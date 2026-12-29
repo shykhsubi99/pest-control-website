@@ -10,10 +10,6 @@ all("[data-tel]").forEach((el) => {
   el.textContent = SITE.phone;
   if (SITE.whatsapp) el.href = `tel:+${SITE.whatsapp}`;
 });
-all("[data-mail]").forEach((el) => {
-  el.textContent = SITE.email;
-  el.href = `mailto:${SITE.email}`;
-});
 if (SITE.whatsapp) {
   all("[data-wa]").forEach((el) => {
     el.href = `https://wa.me/${SITE.whatsapp}`;
@@ -60,5 +56,61 @@ if (form) {
     ].join("\n");
     window.open(`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(message)}`, "_blank", "noopener");
     note.textContent = "WhatsApp is opening with your request.";
+  });
+}
+
+// Motion is skipped for people who ask their device to reduce it
+const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Night inspection: the torch follows the pointer across the house plan
+const plan = document.querySelector(".house");
+if (plan) {
+  const lamps = all("#lamp, #glow");
+  const aim = (x, y) => lamps.forEach((lamp) => {
+    lamp.setAttribute("cx", x);
+    lamp.setAttribute("cy", y);
+  });
+  const follow = (event) => {
+    const box = plan.getBoundingClientRect();
+    aim(((event.clientX - box.left) / box.width) * 600, ((event.clientY - box.top) / box.height) * 360);
+  };
+  plan.addEventListener("pointermove", follow);
+  plan.addEventListener("pointerdown", follow);
+  all(".spot, .tabs button").forEach((button) => {
+    button.addEventListener("click", () => {
+      const spot = document.querySelector(`.spot[data-zone="${button.dataset.zone}"]`);
+      aim(parseFloat(spot.style.left) * 6, parseFloat(spot.style.top) * 3.6);
+    });
+  });
+}
+
+// Sections rise into view once
+if (!calm && "IntersectionObserver" in window) {
+  const watcher = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("in");
+      watcher.unobserve(entry.target);
+    });
+  }, { threshold: 0.12 });
+  all(".split > *, .trio a, .steps li, .faq details").forEach((el, index) => {
+    el.classList.add("rise");
+    el.style.transitionDelay = `${(index % 4) * 90}ms`;
+    watcher.observe(el);
+  });
+}
+
+// Service cards lean towards the mouse
+if (!calm) {
+  all(".trio a").forEach((card) => {
+    card.addEventListener("pointermove", (event) => {
+      if (event.pointerType !== "mouse") return;
+      const box = card.getBoundingClientRect();
+      const x = (event.clientX - box.left) / box.width - 0.5;
+      const y = (event.clientY - box.top) / box.height - 0.5;
+      card.style.transitionDelay = "0ms";
+      card.style.transform = `perspective(900px) rotateX(${-y * 6}deg) rotateY(${x * 8}deg)`;
+    });
+    card.addEventListener("pointerleave", () => (card.style.transform = ""));
   });
 }
