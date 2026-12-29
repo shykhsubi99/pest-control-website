@@ -175,3 +175,6 @@ nav .drop a:hover, nav .drop a[aria-current] { background: var(--mist); }
   .products { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 560px) { .products { grid-template-columns: 1fr; } }
+
+.legal .dev-link { color: #f08a3c; font-weight: 800; text-decoration: none; }
+.legal .dev-link:hover, .legal .dev-link:active, .legal .dev-link:focus-visible { color: #fff; text-decoration: underline; }
