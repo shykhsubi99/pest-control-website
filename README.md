@@ -5,13 +5,11 @@ Static website built with HTML, CSS and JavaScript. No build step: open `index.h
 ## Files
 - `index.html`, `services.html`, `about.html`, `contact.html`: pages
 - `css/style.css`: styling
-- `js/config.js`: **business details (name, phone, WhatsApp, email, address)**
+- `js/config.js`: **business details (name, phone, WhatsApp, address)**
 - `js/main.js`: menu, house plan, booking form
 
-## Before going live
-- Fill in real details in `js/config.js` (the booking button stays off until `whatsapp` is set).
-- Page titles and the text inside the HTML also contain the placeholder name as a fallback.
-- Replace stock photos with real job photos where possible.
+## Temporary details
+- Company name, phone and city are placeholders to be replaced in `js/config.js` (the HTML holds the same values as a fallback).
 
 ## Photos
 Loaded from [Unsplash](https://unsplash.com/license) (free to use). An internet connection is needed to show them.

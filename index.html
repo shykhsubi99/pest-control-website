@@ -14,7 +14,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 4 9v8c0 7 5 11 12 13 7-2 12-6 12-13V9z"/><path d="M10 17l6-5 6 5M12 16v6h8v-6"/></svg><span data-company>YourBrand Pest Control</span></a>
+    <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 4 9v8c0 7 5 11 12 13 7-2 12-6 12-13V9z"/><path d="M10 17l6-5 6 5M12 16v6h8v-6"/></svg><span data-company>Pest Control</span></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="services.html">Services</a><a href="about.html">About us</a><a href="contact.html">Contact</a><a class="btn" href="contact.html#book">Book an inspection</a></nav>
   </div>
@@ -29,19 +29,27 @@
     <p class="actions"><a class="btn" href="contact.html#book">Book an inspection</a><a class="btn ghost" href="services.html">View services</a></p>
   </div>
 </section>
-<section class="wrap block">
+<section class="night"><div class="wrap block">
   <h2>Where pests get into a house</h2>
-  <p class="lead">Choose a point on the plan to see what hides there and how we deal with it.</p>
+  <p class="lead">Move your torch across the house to find what is hiding, then choose a point to see how we deal with it.</p>
   <div class="explorer">
     <div><div class="house"><svg viewBox="0 0 600 360" aria-hidden="true">
 <path class="soil" d="M0 300h600v60H0z"/>
+<defs><radialGradient id="beam"><stop offset="55%" stop-color="#fff"/><stop offset="100%" stop-color="#000"/></radialGradient><mask id="torch" maskUnits="userSpaceOnUse" x="0" y="0" width="600" height="360"><rect width="600" height="360" fill="#000"/><circle id="lamp" cx="194" cy="290" r="95" fill="url(#beam)"/></mask></defs>
+<circle id="glow" cx="194" cy="290" r="95"/>
 <path d="M70 300V150L280 40l210 110v150M70 190h420M270 190v110M270 150v40M70 150h420"/>
 <path d="M100 220h50v45h-50zM320 270h130v30M320 270v30M350 225h80v25h-80zM190 300v-55h45v55"/>
 <path d="M530 300v-60m0 0c-35 0-35-55 0-55s35 55 0 55M505 310h60"/>
+<g class="trail" mask="url(#torch)">
+<path d="M194 318C180 290 215 270 196 240S170 200 205 190 250 160 232 150"/>
+<g class="bugs"><circle cx="196" cy="240" r="4"/><circle cx="203" cy="232" r="4"/><circle cx="188" cy="262" r="4"/><circle cx="214" cy="192" r="4"/><circle cx="230" cy="162" r="4"/><ellipse cx="356" cy="246" rx="9" ry="5"/><ellipse cx="382" cy="262" rx="9" ry="5"/><ellipse cx="338" cy="284" rx="9" ry="5"/><ellipse cx="262" cy="92" rx="16" ry="9"/><ellipse cx="318" cy="112" rx="14" ry="8"/><circle cx="122" cy="232" r="5"/><circle cx="140" cy="250" r="4"/><circle cx="520" cy="262" r="4"/><circle cx="548" cy="248" r="4"/><circle cx="512" cy="236" r="3"/></g>
+<path d="M276 96q-30 14-40-4M330 114q30 6 40 30"/>
+</g>
 </svg><button class="spot" style="left:32.33%;top:88.33%" data-zone="termite" aria-pressed="true" aria-label="Termites: Foundations and woodwork"></button><button class="spot" style="left:59.33%;top:68.33%" data-zone="roach" aria-pressed="false" aria-label="Cockroaches: Kitchen and drains"></button><button class="spot" style="left:43.67%;top:23.89%" data-zone="rat" aria-pressed="false" aria-label="Rodents: Store rooms and roof space"></button><button class="spot" style="left:20.33%;top:66.11%" data-zone="fly" aria-pressed="false" aria-label="Houseflies: Dining areas and waste points"></button><button class="spot" style="left:89.00%;top:74.44%" data-zone="mosq" aria-pressed="false" aria-label="Mosquitoes: Garden and resting walls"></button></div><div class="tabs"><button data-zone="termite" aria-pressed="true">Termites</button><button data-zone="roach" aria-pressed="false">Cockroaches</button><button data-zone="rat" aria-pressed="false">Rodents</button><button data-zone="fly" aria-pressed="false">Houseflies</button><button data-zone="mosq" aria-pressed="false">Mosquitoes</button></div></div>
     <div><article class="panel" data-panel="termite"><img class="" src="https://images.unsplash.com/photo-1612960891902-b525d250aa89?auto=format&fit=crop&w=700&q=75" alt="Termites" loading="lazy"><div><h3>Termites</h3><p class="where">Foundations and woodwork</p><p>They travel up from the soil, hidden inside walls and door frames. We treat the soil, drill and inject along walls, or set bait stations.</p><a class="link" href="services.html#termites">See the treatment</a></div></article><article class="panel" data-panel="roach" hidden><img class="" src="https://images.unsplash.com/photo-1611773236409-f3ee161007a1?auto=format&fit=crop&w=700&q=75" alt="Cockroaches" loading="lazy"><div><h3>Cockroaches</h3><p class="where">Kitchen and drains</p><p>They hide behind cabinets and appliances. Gel and station baits reach them where sprays do not.</p><a class="link" href="services.html#baiting">See the treatment</a></div></article><article class="panel" data-panel="rat" hidden><img class="" src="https://images.unsplash.com/photo-1718345641213-80cfe1424084?auto=format&fit=crop&w=700&q=75" alt="Rodents" loading="lazy"><div><h3>Rodents</h3><p class="where">Store rooms and roof space</p><p>They chew wiring and stored goods. We place secured bait stations and point out entry gaps.</p><a class="link" href="services.html#baiting">See the treatment</a></div></article><article class="panel" data-panel="fly" hidden><img class="" src="https://images.unsplash.com/photo-1657473336610-f66f25a0c9e8?auto=format&fit=crop&w=700&q=75" alt="Houseflies" loading="lazy"><div><h3>Houseflies</h3><p class="where">Dining areas and waste points</p><p>They breed around waste and move to food. General fumigation is paired with advice on bins and screens.</p><a class="link" href="services.html#fumigation">See the treatment</a></div></article><article class="panel" data-panel="mosq" hidden><img class="" src="https://images.unsplash.com/photo-1707943768453-7850f916ebde?auto=format&fit=crop&w=700&q=75" alt="Mosquitoes" loading="lazy"><div><h3>Mosquitoes</h3><p class="where">Garden and resting walls</p><p>They rest on shaded walls and breed in standing water. We use indoor residual spray and thermal fogging.</p><a class="link" href="services.html#mosquitoes">See the treatment</a></div></article></div>
   </div>
-</section>
+</div></section>
+<div class="strip" aria-hidden="true"><div><span>Termites</span><span>Cockroaches</span><span>Rodents</span><span>Houseflies</span><span>Mosquitoes</span><span>Termites</span><span>Cockroaches</span><span>Rodents</span><span>Houseflies</span><span>Mosquitoes</span><span>Termites</span><span>Cockroaches</span><span>Rodents</span><span>Houseflies</span><span>Mosquitoes</span><span>Termites</span><span>Cockroaches</span><span>Rodents</span><span>Houseflies</span><span>Mosquitoes</span></div></div>
 <section class="band">
   <div class="wrap split">
     <img class="" src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=900&q=75" alt="Bright, elegant living room with a marble fireplace" loading="lazy">
@@ -63,24 +71,30 @@
     <a href="services.html#mosquitoes"><img class="" src="https://images.unsplash.com/photo-1747659629851-a92bd71149f6?auto=format&fit=crop&w=900&q=75" alt="Hand holding a sprayer releasing a fine mist" loading="lazy"><h3>Mosquito control</h3><p>Residual spray and fogging.</p></a>
   </div>
 </section>
+<section class="wrap block faq">
+  <h2>Questions homeowners ask</h2>
+  <details><summary>Should termite treatment be done before or after building?</summary><p>Before is best, because the soil can be treated before floors are laid. A finished house can still be treated by drilling and injecting, or with bait stations.</p></details>
+  <details><summary>Do we have to leave the house?</summary><p>It depends on the treatment. We tell you before the visit which rooms to stay out of and for how long.</p></details>
+  <details><summary>We have children and pets. What should we tell you?</summary><p>Tell us about them before we plan the work, along with any aquariums or family members with breathing problems.</p></details>
+  <details><summary>How do I book a visit?</summary><p>Fill in the form on the contact page or message us on WhatsApp.</p></details>
+</section>
 </main>
 <footer class="site-footer">
   <div class="wrap foot">
-    <div><a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 4 9v8c0 7 5 11 12 13 7-2 12-6 12-13V9z"/><path d="M10 17l6-5 6 5M12 16v6h8v-6"/></svg><span data-company>YourBrand Pest Control</span></a><p>Discreet, careful pest management for homes and new construction.</p></div>
+    <div><a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 4 9v8c0 7 5 11 12 13 7-2 12-6 12-13V9z"/><path d="M10 17l6-5 6 5M12 16v6h8v-6"/></svg><span data-company>Pest Control</span></a><p>Discreet, careful pest management for homes and new construction.</p></div>
     <div><h2>Pages</h2><a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">About us</a><a href="contact.html">Contact</a></div>
     <div><h2>Contact</h2>
-      <a data-tel href="contact.html">0300 0000000</a>
-      <a data-mail href="contact.html">info@example.com</a>
-      <span data-address>Your office address, Lahore</span>
+      <a data-tel href="tel:+923235312793">0323 5312793</a>
+      <span data-address>Islamabad, Pakistan</span>
       <span data-hours>Monday to Saturday, 9 am to 6 pm</span>
     </div>
   </div>
   <div class="wrap legal">
-    <span>&copy; <span data-year>2026</span> <span data-company>YourBrand Pest Control</span>. All rights reserved.</span>
+    <span>&copy; <span data-year>2026</span> <span data-company>Pest Control</span>. All rights reserved.</span>
     <a href="https://wa.me/923235312793?text=Hello%20SubhanDev%2C%20I%20want%20a%20website." target="_blank" rel="noopener">Developed by SubhanDev &middot; WhatsApp 0323 5312793</a>
   </div>
 </footer>
-<a class="wa" data-wa href="contact.html#book">WhatsApp us</a>
+<a class="wa" data-wa href="https://wa.me/923235312793" target="_blank" rel="noopener">WhatsApp us</a>
 <script src="js/config.js"></script>
 <script src="js/main.js"></script>
 </body>
