@@ -109,3 +109,44 @@ form .btn { justify-self: start; }
 }
 @media (max-width: 520px) { form, .steps { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Night inspection */
+.night { background: #0b1a15; color: #fff; }
+.night .lead, .night .where { color: #cbb98c; }
+.night .house { background: #0f241d; border-color: rgba(176,141,72,.35); touch-action: pan-y; }
+.night .house svg { stroke: #7f9a8e; }
+.night .house .soil { fill: #1a3128; }
+.night #glow { fill: #f3dfa6; opacity: .13; stroke: none; }
+.night #lamp { stroke: none; }
+.night .trail { fill: none; stroke: #e0b85f; stroke-width: 2.5; }
+.night .trail path { stroke-dasharray: 2 7; animation: crawl 1.4s linear infinite; }
+.night .trail .bugs { fill: #f0c873; stroke: none; }
+.night .tabs button { color: #fff; border-color: #56736a; }
+.night .tabs button[aria-pressed="true"] { background: var(--brass); color: var(--forest); border-color: var(--brass); }
+.night .spot[aria-pressed="true"] { background-color: #fff; }
+.panel { animation: appear .5s ease; }
+
+.strip { overflow: hidden; background: var(--brass); color: var(--forest); padding-block: .8rem; }
+.strip div { display: flex; width: max-content; animation: slide 40s linear infinite; }
+.strip span { font: 1.3rem var(--display); padding-inline: 2.2rem; }
+
+.faq details { border-top: 1px solid rgba(17,38,31,.2); padding-block: 1.1rem; }
+.faq summary { cursor: pointer; font-weight: 600; font-size: 1.1rem; }
+.faq details p { margin: .7rem 0 0; }
+
+/* Entrance motion */
+.hero-img { animation: settle 9s ease-out both; }
+.hero { overflow: hidden; }
+.hero-text > * { animation: appear .9s ease both; }
+.hero-text > :nth-child(2) { animation-delay: .15s; }
+.hero-text > :nth-child(3) { animation-delay: .3s; }
+.rise { opacity: 0; translate: 0 28px; transition: opacity .7s ease, translate .7s ease, transform .2s ease; }
+.rise.in { opacity: 1; translate: 0 0; }
+.btn { transition: background .2s, translate .2s; }
+.btn:hover { translate: 0 -2px; }
+
+@keyframes crawl { to { stroke-dashoffset: -18; } }
+@keyframes slide { to { transform: translateX(-50%); } }
+@keyframes settle { from { scale: 1.12; } to { scale: 1; } }
+@keyframes appear { from { opacity: 0; translate: 0 18px; } to { opacity: 1; translate: 0 0; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
